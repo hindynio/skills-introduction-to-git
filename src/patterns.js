@@ -1,6 +1,7 @@
 // Coding error patterns (5x5)
 const ERROR_PATTERNS = [
   {
+<<<<<<< HEAD
   name: "Null Pointer",
   pattern: [
     [0, 1, 1, 1, 0],
@@ -10,6 +11,17 @@ const ERROR_PATTERNS = [
     [0, 0, 1, 0, 0],
   ],
 },
+=======
+    name: "Null Pointer",
+    pattern: [
+      [1, 1, 1, 1, 1],
+      [1, 0, 0, 0, 1],
+      [1, 0, 1, 0, 1],
+      [1, 0, 0, 0, 1],
+      [1, 1, 1, 1, 1],
+    ],
+  },
+>>>>>>> origin/main
   {
     name: "Memory Leak",
     pattern: [
